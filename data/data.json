@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "en": "🌮 Classic Tacos al Pastor",
+      "es": "🌮 Tacos al Pastor Clásicos",
+      "it": "🌮 Tacos al Pastor Classici"
+    },
+    "price": 12.99,
+    "image": "images/tacos_pastor.png",
+    "desc": {
+      "en": "Marinated pork, pineapple, cilantro",
+      "es": "Cerdo adobado, piña, cilantro",
+      "it": "Maiale marinato, ananas, coriandolo"
+    }
+  },
+  {
+    "id": 2,
+    "name": {
+      "en": "🥑 Super Nachos Fiesta",
+      "es": "🥑 Super Nachos Fiesta",
+      "it": "🥑 Super Nachos Fiesta"
+    },
+    "price": 14.49,
+    "image": "images/super_nachos_fiesta.png",
+    "desc": {
+      "en": "Beans, cheese, guac, jalapeños",
+      "es": "Frijoles, queso, guacamole, jalapeños",
+      "it": "Fagioli, formaggio, guacamole, jalapeños"
+    }
+  },
+  {
+    "id": 3,
+    "name": {
+      "en": "🍗 Pollo Asado Burrito",
+      "es": "🍗 Burrito de Pollo Asado",
+      "it": "🍗 Burrito di Pollo Asado"
+    },
+    "price": 13.99,
+    "image": "images/pollo_asado_burrito.png",
+    "desc": {
+      "en": "Grilled chicken, rice, salsa verde",
+      "es": "Pollo a la parrilla, arroz, salsa verde",
+      "it": "Pollo alla griglia, riso, salsa verde"
+    }
+  },
+  {
+    "id": 4,
+    "name": {
+      "en": "🐟 Baja Fish Tacos",
+      "es": "🐟 Tacos de Pescado Estilo Baja",
+      "it": "🐟 Tacos di Pesce Baja"
+    },
+    "price": 15.99,
+    "image": "images/baja_fish_tacos.png",
+    "desc": {
+      "en": "Crispy fish, cabbage, lime crema",
+      "es": "Pescado crujiente, col, crema de lima",
+      "it": "Pesce croccante, cavolo, crema al lime"
+    }
+  },
+  {
+    "id": 5,
+    "name": {
+      "en": "🧀 Quesabirria & Consomé",
+      "es": "🧀 Quesabirria con Consomé",
+      "it": "🧀 Quesabirria con Consomé"
+    },
+    "price": 16.49,
+    "image": "images/quesabirria_consome.png",
+    "desc": {
+      "en": "Birria dipped cheese tacos",
+      "es": "Tacos de queso bañados en birria",
+      "it": "Tacos al formaggio immersi nella birria"
+    }
+  },
+  {
+    "id": 6,
+    "name": {
+      "en": "🍫 Churros con Chocolate",
+      "es": "🍫 Churros con Chocolate",
+      "it": "🍫 Churros al Cioccolato"
+    },
+    "price": 6.99,
+    "image": "images/churros_chocolate.png",
+    "desc": {
+      "en": "Cinnamon sugar, thick chocolate dip",
+      "es": "Azúcar y canela, salsa de chocolate espesa",
+      "it": "Zucchero e cannella, salsa al cioccolato densa"
+    }
+  },
+  {
+    "id": 7,
+    "name": {
+      "en": "🌶️ Chile Relleno Plate",
+      "es": "🌶️ Plato de Chile Relleno",
+      "it": "🌶️ Piatto Chile Relleno"
+    },
+    "price": 17.99,
+    "image": "images/chile_relleno_plate.png",
+    "desc": {
+      "en": "Poblano pepper stuffed with cheese",
+      "es": "Chile poblano relleno de queso",
+      "it": "Peperone poblano ripieno di formaggio"
+    }
+  },
+  {
+    "id": 8,
+    "name": {
+      "en": "🍤 Camarones a la Diabla",
+      "es": "🍤 Camarones a la Diabla",
+      "it": "🍤 Gamberi alla Diavola"
+    },
+    "price": 19.99,
+    "image": "images/camarones_diabla.png",
+    "desc": {
+      "en": "Spicy devil shrimp",
+      "es": "Camarones picantes diabla",
+      "it": "Gamberi piccanti diavola"
+    }
+  },
+  {
+    "id": 9,
+    "name": {
+      "en": "🥩 Carne Asada Fries",
+      "es": "🥩 Papas con Carne Asada",
+      "it": "🥩 Patate con Carne Asada"
+    },
+    "price": 15.49,
+    "image": "images/carne_asada_fries.png",
+    "desc": {
+      "en": "Steak, fries, cheese, guac",
+      "es": "Carne asada, papas, queso, guacamole",
+      "it": "Bistecca, patatine, formaggio, guacamole"
+    }
+  },
+  {
+    "id": 10,
+    "name": {
+      "en": "🌽 Elote Callejero",
+      "es": "🌽 Elote Callejero",
+      "it": "🌽 Mais di Strada"
+    },
+    "price": 5.99,
+    "image": "images/elote_callejero.png",
+    "desc": {
+      "en": "Mexican street corn",
+      "es": "Elote estilo mexicano",
+      "it": "Mais messicano di strada"
+    }
+  },
+  {
+    "id": 11,
+    "name": {
+      "en": "🍲 Pozole Rojo",
+      "es": "🍲 Pozole Rojo",
+      "it": "🍲 Pozole Rosso"
+    },
+    "price": 14.99,
+    "image": "images/pozole_rojo.png",
+    "desc": {
+      "en": "Hominy & pork stew",
+      "es": "Guisado de maíz y cerdo",
+      "it": "Stufato di maíz e maiale"
+    }
+  },
+  {
+    "id": 12,
+    "name": {
+      "en": "🥭 Mangonada Mocktail",
+      "es": "🥭 Mangonada sin alcohol",
+      "it": "🥭 Mangonada Analcolica"
+    },
+    "price": 7.49,
+    "image": "images/mangonada_mocktail.png",
+    "desc": {
+      "en": "Mango sorbet, chamoy, tajin",
+      "es": "Sorbete de mango, chamoy, tajín",
+      "it": "Sorbetto al mango, chamoy, tajin"
+    }
+  }
+]

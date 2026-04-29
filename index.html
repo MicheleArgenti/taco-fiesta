@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Taco Fiesta | Vibrant Mexican Restaurant - Main Page</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style/style.css">
+  <script src="scripts/script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <div class="logo"><a href="#">🌮 Taco <span>Fiesta</span> 🌯</a></div>
+    <div class="nav-links">
+      <a href="#menu" id="navMenuLink">Menu</a>
+      <a href="#catering" id="navCateringLink">Catering</a>
+      <a href="#party" id="navPartyLink">Birthday Fiesta</a>
+      <a href="cart.html" id="cartPageLink"><i class="fas fa-shopping-cart"></i> <span id="cartLabel">Cart</span> (<span
+          id="cartCountNav">0</span>)</a>
+      <button id="langButtonNav" class="lang-switch"><i class="fas fa-globe"></i> <span id="langBtnTextNav">🇬🇧
+          EN</span></button>
+    </div>
+    <button class="hamburger" id="hamburgerBtn"><i class="fas fa-bars"></i></button>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-menu" id="closeMenuBtn"><i class="fas fa-times"></i></button>
+    <a href="#menu" id="mobileMenuLink"><i class="fas fa-utensils"></i> Menu</a>
+    <a href="#catering" id="mobileCateringLink"><i class="fas fa-truck"></i> Catering</a>
+    <a href="#party" id="mobilePartyLink"><i class="fas fa-birthday-cake"></i> Birthday Fiesta</a>
+    <a href="cart.html" id="mobileCartLink"><i class="fas fa-shopping-cart"></i> Cart (<span
+        id="cartCountMobile">0</span>)</a>
+    <button id="langButtonMobile" class="lang-switch" style="background: var(--taco-orange);"><i
+        class="fas fa-globe"></i> <span id="langBtnTextMobile">🇬🇧 EN</span></button>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <section class="hero">
+    <h1 id="heroTitle">¡Viva la Fiesta! 🌟</h1>
+    <p id="heroText">Authentic Mexican flavors + vibrant celebrations</p>
+    <div class="btn-group">
+      <a href="#menu" class="btn" id="heroBtnOrder"><i class="fas fa-utensils"></i> Order Now</a>
+      <a href="#catering" class="btn btn-outline" id="heroBtnCatering"><i class="fas fa-truck"></i> Catering</a>
+      <a href="#party" class="btn btn-outline" id="heroBtnParty"><i class="fas fa-birthday-cake"></i> Book a Party</a>
+    </div>
+  </section>
+
+  <div class="container" id="menu">
+    <div class="title-wrapper">
+      <div class="section-title" id="menuSectionTitle">🌮 Feast Our Favorites 🌯</div>
+    </div>
+    <div id="menuGridContainer">
+      <div class="loading-spinner"><i class="fas fa-spinner fa-pulse"></i> Loading menu from JSON...</div>
+    </div>
+    <div style="text-align: center; margin-top: 1rem;">
+      <a href="cart.html" class="btn"><i class="fas fa-shopping-bag"></i> <span id="viewCartBtnText">View Cart</span>
+        (<span id="cartCountFooter">0</span>)</a>
+    </div>
+  </div>
+
+  <div class="container" id="catering">
+    <div class="title-wrapper">
+      <div class="section-title" id="cateringSectionTitle">🎉 Catering & Private Parties 🎊</div>
+    </div>
+    <div class="double-card">
+      <div class="form-card">
+        <h3 id="cateringFormTitle"><i class="fas fa-taco"></i> Catering Request</h3>
+        <form id="cateringForm">
+          <div class="input-group"><label id="caterNameLabel">Your Name</label><input type="text" id="caterName"
+              required></div>
+          <div class="input-group"><label id="caterContactLabel">Email / Phone</label><input type="text"
+              id="caterContact" required></div>
+          <div class="input-group"><label id="caterDateLabel">Event Date</label><input type="date" id="caterDate"
+              required></div>
+          <div class="input-group"><label id="caterGuestsLabel">Number of Guests</label><input type="number"
+              id="caterGuests" min="5" value="20" required></div>
+          <div class="input-group"><label id="caterNotesLabel">Special Notes</label><textarea id="caterNotes"
+              rows="2"></textarea></div>
+          <button type="submit" class="btn" id="caterSubmitBtn" style="background:#f4a261; width:100%"><i
+              class="fas fa-calendar-check"></i> Request Quote</button>
+        </form>
+        <div id="cateringStatus"></div>
+        <div class="booking-list"><strong id="cateringPendingTitle">📋 Pending Requests:</strong>
+          <div id="cateringRequestsContainer"></div>
+        </div>
+      </div>
+      <div class="form-card" id="party">
+        <h3 id="partyFormTitle"><i class="fas fa-birthday-cake"></i> Birthday Fiesta Package</h3>
+        <form id="partyForm">
+          <div class="input-group"><label id="partyNameLabel">Host Name</label><input type="text" id="partyName"
+              required></div>
+          <div class="input-group"><label id="partyContactLabel">Contact</label><input type="text" id="partyContact"
+              required></div>
+          <div class="input-group"><label id="partyDateLabel">Party Date</label><input type="date" id="partyDate"
+              required></div>
+          <div class="input-group"><label id="partyGuestsLabel">Guests</label><input type="text" id="partyGuests"
+              required></div>
+          <div class="input-group"><label id="partyExtrasLabel">Extras</label><textarea id="partyExtras"
+              rows="2"></textarea></div>
+          <button type="submit" class="btn" id="partySubmitBtn" style="background:#e63946; width:100%"><i
+              class="fas fa-party-horn"></i> Reserve Bash</button>
+        </form>
+        <div id="partyStatus"></div>
+        <div class="booking-list"><strong id="partyUpcomingTitle">🎈 Upcoming Parties:</strong>
+          <div id="partyBookingsContainer"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cartToast" class="cart-toast">✨ Item added to cart!</div>
+
+  <footer>
+    <p>🌮 Taco Fiesta – Sabor & Alegría 🌯 | Mobile Friendly | Multi-Language | Data from JSON</p>
+    <p>123 Fiesta Lane, Austin TX | Call us: (512) 555-TACO | Mon-Sun 11am - 10pm</p>
+    <p><i class="fas fa-heart" style="color:#ffd166;"></i> Authentic recipes, family-owned, every day is a fiesta!</p>
+  </footer>
+</body>
+
+</html>

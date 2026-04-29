@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Taco Fiesta | Vibrant Mexican Restaurant - Cart Page</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style/cart.css">
+  <script src="scripts/cart.js" defer></script>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <div class="logo"><a href="#">🌮 Taco <span>Fiesta</span> 🌯</a></div>
+    <div class="nav-links">
+      <a href="index.html" id="navMenuLink">Menu</a>
+      <a href="index.html#catering" id="navCateringLink">Catering</a>
+      <a href="index.html#party" id="navPartyLink">Birthday Fiesta</a>
+      <a href="cart.html" id="cartPageLink"><i class="fas fa-shopping-cart"></i> <span id="cartLabel">Cart</span> (<span
+          id="cartCountNav">0</span>)</a>
+      <button id="langButtonNav" class="lang-switch"><i class="fas fa-globe"></i> <span id="langBtnTextNav">🇬🇧
+          EN</span></button>
+    </div>
+    <button class="hamburger" id="hamburgerBtn"><i class="fas fa-bars"></i></button>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-menu" id="closeMenuBtn"><i class="fas fa-times"></i></button>
+    <a href="index.html" id="mobileMenuLink"><i class="fas fa-utensils"></i> Menu</a>
+    <a href="index.html#catering" id="mobileCateringLink"><i class="fas fa-truck"></i> Catering</a>
+    <a href="index.html#party" id="mobilePartyLink"><i class="fas fa-birthday-cake"></i> Birthday Fiesta</a>
+    <a href="cart.html" id="mobileCartLink"><i class="fas fa-shopping-cart"></i> Cart (<span
+        id="cartCountMobile">0</span>)</a>
+    <button id="langButtonMobile" class="lang-switch" style="background: var(--taco-orange);"><i
+        class="fas fa-globe"></i> <span id="langBtnTextMobile">🇬🇧 EN</span></button>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="container">
+    <div class="title-wrapper">
+      <div class="section-title" id="cartPageTitle">🛒 Your Fiesta Cart 🛒</div>
+    </div>
+    <div id="cartContainer" class="cart-page">
+      <!-- Cart content will be injected here -->
+      <div class="loading-spinner"><i class="fas fa-spinner fa-pulse"></i> Loading cart...</div>
+    </div>
+  </div>
+
+  <footer>
+    <p>🌮 Taco Fiesta – Sabor & Alegría 🌯 | Authentic Mexican flavors</p>
+    <p>123 Fiesta Lane, Austin TX | Call us: (512) 555-TACO</p>
+  </footer>
+</body>
+
+</html>
